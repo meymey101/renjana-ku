@@ -1,0 +1,12 @@
+body {
+    background-color: #050b10; /* Warna latar gelap */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin: 0;
+}
+
+/* Animasi bunga diatur menggunakan properti custom 
+   seperti --fl-speed, --fl-color, dsb yang ada di file eksternal tersebut */

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://rerofya.github.io/resources/flower.css">
+    <title>Flower Animation</title>
+    <style>
+        /* Tambahan agar teks muncul di atas bunga */
+        .pesan {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            background-color: rgba(30, 70, 70, 0.85); 
+            padding: 20px 30px;
+            border-radius: 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            z-index: 1000;
+            max-width: 300px;
+            border: 2px solid rgba(130, 240, 255, 0.3);
+        }
+
+.pesan p {
+            color: white; 
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            font-style: italic;
+            margin: 0;
+            line-height: 1.4;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+.emoji {
+    font-size: 40px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* Tombol Musik Bulat Pink di Kanan Bawah */
+        .music-button {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            width: 65px;
+            height: 65px;
+            background-color: #f080a0;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            z-index: 2000;
+            box-shadow: 0 4px 15px rgba(240, 128, 160, 0.5);
+            transition: transform 0.2s;
+        }
+
+        .music-button:active {
+            transform: scale(0.9);
+        }
+
+        .music-icon {
+            color: white;
+            font-size: 35px;
+        }
+    </style>
+</head>
+<body class="not-loaded">
+
+    <!-- Area Pesan -->
+    <div class="pesan">
+        <span class="emoji">❤️</span>
+        <p>“Meskipun pandangku rabun menggelut, kau adalah satu yang selalu jelas kulihat hadirnya”</p>
+    </div>
+
+    <!-- Tombol Musik -->
+    <div class="music-button" onclick="playMusic()">
+        <span class="music-icon">♪</span>
+    </div>
+
+    <div id="flower-container"></div>
+
+    <audio id="mySong" src="monolog.mp3" loop>
+
+    <script src="script.js"></script>
+
+    <script>
+        // Fungsi untuk putar musik saat tombol diklik
+        function playMusic() {
+            const song = document.getElementById('mySong');
+            song.play();
+        }
+    </script>
+</body>
+</html>
